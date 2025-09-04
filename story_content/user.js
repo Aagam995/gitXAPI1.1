@@ -29,7 +29,7 @@ var statement = {
         display: {"en-US": "completed"}
     },
     object: {
-        id: "https://aagam995.github.io/gitXAPI/",
+        id: "https://aagam995.github.io/gitXAPI1.1/",
         objectType: "Activity",
         objectName: "Quiz 1"
     },
@@ -61,7 +61,7 @@ var statement = {
         display: {"en-US": "completed"}
     },
     object: {
-        id: "https://aagam995.github.io/gitXAPI/",
+        id: "https://aagam995.github.io/gitXAPI1.1/",
         objectType: "Activity",
         objectName: "Quiz 1"
     },

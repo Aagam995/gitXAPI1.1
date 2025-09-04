@@ -2,7 +2,7 @@
 <tincan xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://projecttincan.com/tincan.xsd">
 	<activities>
 		<activity id="urn:articulate:storyline:5bLOOuVuQrN" type="http://adlnet.gov/expapi/activities/course">
-			<name lang="und">Untitled1</name>
+			<name lang="und">gitxapi</name>
 			<description lang="und" />
 			<launch lang="und">index_lms.html</launch>
 		</activity>

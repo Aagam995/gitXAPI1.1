@@ -27468,8 +27468,8 @@ var Cmi5;
 }());
 /* declare globals that are set via Desktop token replacement for configuration */
 var TC_COURSE_ID = "_5bLOOuVuQrN";
-var TC_COURSE_NAME = "Untitled1";
-var TC_COURSE_DESC = "Untitled1";
+var TC_COURSE_NAME = "gitxapi";
+var TC_COURSE_DESC = "gitxapi";
 var TC_RECORD_STORES = "[]";
 
 /* declare other globals we'll use */
